@@ -1,0 +1,75 @@
+/* 
+  Simple, minimal global styles.
+  Designed to look like a basic, raw student assignment.
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff; /* Simple white background */
+  color: #333333;
+  padding: 20px;
+}
+
+/* Very simple header bar at the top with a bottom border */
+.navbar {
+  border-bottom: 2px solid #333333;
+  padding: 15px 0;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  font-size: 24px;
+  color: #333333;
+}
+
+.navbar .user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar .btn-logout {
+  background-color: #ff4d4d;
+  color: white;
+  border: 1px solid #cc0000;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.navbar .btn-logout:hover {
+  background-color: #e60000;
+}
+
+/* Simple rectangular buttons */
+.btn {
+  padding: 8px 16px;
+  border: 1px solid #333333;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #f0f0f0;
+  color: #333333;
+}
+
+.btn-primary:hover {
+  background-color: #e0e0e0;
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+  display: block;
+}
